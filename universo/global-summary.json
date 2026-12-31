@@ -1,12 +1,12 @@
 {
   "schema": "laplace-u002-global-summary-v1",
-  "at": "2026-12-31T06:57:45.843Z",
+  "at": "2026-12-31T15:31:49.429Z",
   "known_signals": 369,
   "domains": 6,
   "observed_sources": 52,
   "failed_sources": 0,
-  "snapshot_sha256": "e39674241269a617e6ce3836629489c6e47a51a75f9adefe211d0eb5cca82a01",
-  "capture_sha256": "53c7b226a8461657155cf81bf97b3c54528f8b48829a9ce53147a955484f3c2d",
+  "snapshot_sha256": "b717802ed37e4849c440bb29cad444c7b56b20bade33f116034eb3adc7704d0a",
+  "capture_sha256": "73e286d10c5ecee6c039960785851cb7827b851821c338c30fbeef8551059520",
   "prediction_inputs_enabled": false,
   "automatic_trading": false
 }
